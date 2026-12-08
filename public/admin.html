@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Painel de mensagens</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="dashboard">
+    <header class="dash-header">
+      <div><div class="eyebrow">ÁREA RESTRITA</div><h1>Painel de mensagens</h1><p class="muted">Acompanhe as mensagens enviadas pelos visitantes.</p></div>
+      <button id="logout-button" class="secondary hidden" type="button">Sair</button>
+    </header>
+    <section id="login-card" class="panel login-card">
+      <h2>Entrar como administrador</h2>
+      <form id="login-form">
+        <label for="token">Senha de administrador</label><input id="token" type="password" autocomplete="current-password" required>
+        <button type="submit">Entrar</button><p id="login-feedback" class="feedback" role="status"></p>
+      </form>
+    </section>
+    <section id="messages-section" class="hidden">
+      <div class="toolbar">
+        <div class="stat"><span class="muted">Mensagens carregadas</span><strong id="total">0</strong></div>
+        <input id="search" type="search" placeholder="Pesquisar nas mensagens..." aria-label="Pesquisar nas mensagens">
+      </div>
+      <div id="connection-status" class="connection-status">Conectando...</div>
+      <div id="messages" class="messages-list"></div>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

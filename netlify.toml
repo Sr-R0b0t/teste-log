@@ -1,0 +1,8 @@
+[build]
+  publish = "public"
+
+# Evita cache de configuração da URL da API durante testes.
+[[headers]]
+  for = "/config.js"
+  [headers.values]
+    Cache-Control = "no-store"
